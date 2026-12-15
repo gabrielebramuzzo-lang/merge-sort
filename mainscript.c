@@ -4,5 +4,5 @@
 int main() {
 
 
-	return 0; gay
+	return 0; gay sari tu giangi
 }
