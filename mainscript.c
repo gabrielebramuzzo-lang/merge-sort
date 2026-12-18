@@ -8,17 +8,20 @@ ripete finche non rimangono tanti array con un solo elemento
 #define N 50
 #include <stdio.h>
 
-void mergeSort() {
+void mergeSort(int v[], int inizio, int fine) {
+    inizio = 0;
+    fine = N - 1;
+
 
 }
 
 int main() {
-    int arr[100];
+    int array[N];
 
     printf("Scrivi il tuo array di numeri: \n");
-    scanf("%s", arr);
+    scanf("%s", array);
 
-    printf("Hai inserito: %s\n", arr);
+    printf("Hai inserito: %s\n", array);
 
     return 0;
 }
