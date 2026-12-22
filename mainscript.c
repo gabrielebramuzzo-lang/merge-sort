@@ -12,7 +12,8 @@ void merge(int v[], int inizio, int meta, int fine) {
         if (v[i] <= v[j]) {
             temp[k] = v[i];
             i++;
-        } else {
+        }
+        else {
             temp[k] = v[j];
             j++;
         }
@@ -50,8 +51,9 @@ int main() {
     int array[N];
     int n;
 
-    printf("Quanti numeri vuoi inserire (max %d)? ", N);
+    printf("Quanti numeri vuoi inserire (massimo %d)? ", N);
     scanf("%d", &n);
+    printf("\n");
 
     if (n <= 0 || n > N) {
         printf("Numero non valido.\n");
